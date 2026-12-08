@@ -27,30 +27,28 @@ response.
 
 ## Certifications earned
 
-**Microsoft**
+**AI**
 - Microsoft Certified: Azure AI Engineer Associate
 - Microsoft Certified: AI Transformation Leader
-- Microsoft Certified: Azure Developer Associate
-- Microsoft Certified: Azure Fundamentals
 - Exam AI-500: Designing and Implementing Multi-Agent AI Solutions
-- Developing Microsoft Azure and Web Services
-- Developing ASP.NET MVC Web Applications
-- Pro: Designing and Developing Web-based Applications Using the Microsoft .NET Framework 3.5
-- TS: Microsoft .NET Framework - Application Development Foundation
-- Microsoft SQL Server certification
+- Google Generative AI Leader
+- GitHub Copilot
 
-**Splunk**
+**Observability**
 - Splunk Cloud Certified Admin
 - Splunk Core Certified Advanced Power User
 - Splunk Core Certified Power User
 - Splunk Core Certified User
 
-**GitHub**
-- GitHub Copilot
+**Developer**
+- Microsoft Certified: Azure Developer Associate
+- Microsoft Certified: Azure Fundamentals
+- Developing Microsoft Azure and Web Services
+- Developing ASP.NET MVC Web Applications
+- Pro: Designing and Developing Web-based Applications Using the Microsoft .NET Framework 3.5
+- TS: Microsoft .NET Framework - Application Development Foundation
+- Microsoft SQL Server certification
 - GitHub Foundations
-
-**Google**
-- Generative AI Leader
 
 ## Badges
 - AI Skills Fest 2026, Microsoft
